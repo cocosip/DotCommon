@@ -13,7 +13,7 @@
     net9.0 overrides it back to 9.x below. Bump the property, never the PackageVersion.
   -->
   <PropertyGroup>
-    <DotCommonMSExtensionsRange>[10.0.0,11.0.0)</DotCommonMSExtensionsRange>
+    <DotCommonMSExtensionsRange>[10.0.16,11.0.0)</DotCommonMSExtensionsRange>
     <DotCommonCachingMemoryRange>[10.0.0,11.0.0)</DotCommonCachingMemoryRange>
     <DotCommonCachingHybridRange>[10.0.0,11.0.0)</DotCommonCachingHybridRange>
     <DotCommonAutoMapperRange>[15.1.4,16.0.0)</DotCommonAutoMapperRange>
@@ -57,10 +57,10 @@
     <PackageVersion Include="DistributedLock.Core" Version="$(DotCommonDistributedLockRange)" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
     <PackageVersion Include="Nito.AsyncEx.Context" Version="5.1.2" />
-    <PackageVersion Include="Serilog" Version="4.4.0" />
+    <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="Serilog.Extensions.Logging" Version="10.0.0" />
-    <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
-    <PackageVersion Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+    <PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
   </ItemGroup>
 
   <!-- netstandard-only polyfills, never part of the published dependency groups -->
@@ -75,10 +75,7 @@
 
   <!-- Test tooling -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="Moq" Version="4.21.0" />
-    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
   </ItemGroup>
 </Project>
