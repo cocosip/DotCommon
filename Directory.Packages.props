@@ -14,22 +14,21 @@
   -->
   <PropertyGroup>
     <DotCommonMSExtensionsRange>[10.0.16,11.0.0)</DotCommonMSExtensionsRange>
-    <DotCommonCachingMemoryRange>[10.0.0,11.0.0)</DotCommonCachingMemoryRange>
-    <DotCommonCachingHybridRange>[10.0.0,11.0.0)</DotCommonCachingHybridRange>
+    <DotCommonCachingMemoryRange>[10.0.16,11.0.0)</DotCommonCachingMemoryRange>
+    <DotCommonCachingHybridRange>[10.11.1,11.0.0)</DotCommonCachingHybridRange>
     <DotCommonAutoMapperRange>[15.1.4,16.0.0)</DotCommonAutoMapperRange>
   </PropertyGroup>
 
   <!-- net9.0 stays on the 9.x line. -->
   <PropertyGroup Condition="'$(TargetFramework)' == 'net9.0'">
-    <DotCommonMSExtensionsRange>[9.0.0,10.0.0)</DotCommonMSExtensionsRange>
-    <!-- Caching.Memory needs the 9.0.3 floor: HybridCache 9.3.0 depends on it, a lower floor restores as NU1605. -->
-    <DotCommonCachingMemoryRange>[9.0.3,10.0.0)</DotCommonCachingMemoryRange>
-    <DotCommonCachingHybridRange>[9.3.0,10.0.0)</DotCommonCachingHybridRange>
+    <DotCommonMSExtensionsRange>[9.0.23,10.0.0)</DotCommonMSExtensionsRange>
+    <DotCommonCachingMemoryRange>[9.0.23,10.0.0)</DotCommonCachingMemoryRange>
+    <DotCommonCachingHybridRange>[9.10.0,10.0.0)</DotCommonCachingHybridRange>
   </PropertyGroup>
 
-  <!-- AutoMapper 16 is net10.0 only. -->
+  <!-- AutoMapper 16+ depends on the 10.x Microsoft.Extensions line, so it is net10.0 only. -->
   <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <DotCommonAutoMapperRange>[16.3.0,17.0.0)</DotCommonAutoMapperRange>
+    <DotCommonAutoMapperRange>[17.0.0,18.0.0)</DotCommonAutoMapperRange>
   </PropertyGroup>
 
   <!-- Microsoft.Extensions.* and System.Text.Json -->
