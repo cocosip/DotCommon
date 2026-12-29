@@ -565,9 +565,12 @@ CreateMap<User, UserDto>()
 
 ## 依赖项
 
-- AutoMapper (>= 15.1.0)
 - DotCommon
-- Microsoft.Extensions.DependencyInjection
+- AutoMapper：`net10.0` 为 `[17.0.0,18.0.0)`；`net9.0`、`netstandard2.0`、`netstandard2.1` 为 `[15.1.4,16.0.0)`
+- Microsoft.Extensions.DependencyInjection（经 DotCommon 传递引入，随目标框架使用 10.x 或 9.x 版本线）
+- 目标框架：`netstandard2.0`、`netstandard2.1`、`net9.0`、`net10.0`
+
+> AutoMapper 16+ 依赖 10.x 的 `Microsoft.Extensions.*`，因此仅 `net10.0` 使用 17.x。
 
 ## 许可证
 

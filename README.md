@@ -50,6 +50,8 @@ DotCommon 是一个面向 .NET 的通用基础类库，围绕序列化、对象�
 
 > .NET 9 已结束官方支持，保留 `net9.0` 目标仅为兼容性。
 
+> `AutoMapper` 16+ 依赖 10.x 的 `Microsoft.Extensions.*`，因此仅 `net10.0` 使用 17.x；`net9.0` 与 `netstandard2.0/2.1` 保持 15.x。
+
 ## 安装
 
 安装核心包：
@@ -227,6 +229,7 @@ dotnet pack DotCommon.slnx -c Release -o dest
 项目通过 `Directory.Packages.props` 集中管理依赖版本，不在单个 `.csproj` 中重复指定版本。
 微软系包的版本线统一用变量（如 `DotCommonMSExtensionsRange`）定义一次，再按目标框架覆盖：
 所有目标框架默认走 10.x，只有 `net9.0` 覆盖回 9.x。
+`AutoMapper` 同样按目标框架分线：仅 `net10.0` 使用 16+，`net9.0` 与 `netstandard` 保持 15.x。
 
 主要依赖包括：
 

@@ -210,6 +210,17 @@ await using (var handle = await _lock.TryAcquireAsync(
 
 更多信息请参考 [Medallion.Threading](https://github.com/madelson/DistributedLock) 文档。
 
+## 依赖项
+
+- DotCommon
+- DistributedLock.Core `[1.0.9,2.0.0)`
+- Microsoft.Extensions.Options
+  - `net10.0`、`netstandard2.0`、`netstandard2.1`：`[10.0.16,11.0.0)`
+  - `net9.0`：`[9.0.23,10.0.0)`
+- 目标框架：`netstandard2.0`、`netstandard2.1`、`net9.0`、`net10.0`
+
+Redis、SQL Server 等外部后端所需的 `DistributedLock.*` 包由使用方按需安装，见[支持的后端](#支持的后端)。
+
 ## 许可证
 
 MIT License

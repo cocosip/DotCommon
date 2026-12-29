@@ -364,8 +364,9 @@ Console.WriteLine($"SM4 加密结果: {encrypted}");
 
 ## 依赖项
 
-- BouncyCastle.Cryptography (>= 2.6.2)
+- BouncyCastle.Cryptography `[2.7.0,3.0.0)`
 - DotCommon
+- 目标框架：`netstandard2.0`、`netstandard2.1`、`net9.0`、`net10.0`
 
 ## 许可证
 
